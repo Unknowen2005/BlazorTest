@@ -1,0 +1,30 @@
+﻿@page "/"
+
+<PageTitle>Departamento de pesquisas & Desenvolvimento</PageTitle>
+
+<div style="font-family: Arial, sans-serif; padding: 20px;">
+    <h1>🚀 Aplicação Blazor - Ambiente de Testes</h1>
+    <p>Esta é uma aplicação de homologação rápida para validação de hospedagem, feita pelo departamento de pesquisas & Desenvolvimento.</p>
+
+    <div style="margin-top: 20px; padding: 15px; background-color: #e2e8f0; border-radius: 5px;">
+        <h3>Status da Aplicação:</h3>
+        <p><strong>Framework:</strong> .NET 9 / Blazor</p>
+        <p><strong>Status do Servidor:</strong> Online</p>
+        <p><strong>Horário do Teste:</strong> @DateTime.Now.ToString("dd/MM/yyyy HH:mm:ss")</p>
+        <p><strong>Desenvolvido por :</strong>Inocêncio W. Kayove </p>
+    </div>
+
+    <button style="margin-top: 15px; padding: 10px 20px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer;"
+            @onclick="Incrementar">
+        Clique para Testar Reatividade: @contador
+    </button>
+</div>
+
+@code {
+    private int contador = 0;
+
+    private void Incrementar()
+    {
+        contador++;
+    }
+}
